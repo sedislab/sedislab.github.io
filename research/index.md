@@ -8,9 +8,9 @@ nav:
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
 You can read more about our work on <a href="https://scholar.google.com/citations?user=9zsFLyIAAAAJ&hl=en">Google Scholar</a>.
-<!--
-{% include section.html %}
 
+{% include section.html %}
+<!--
 ## Highlighted
 
 {% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
