@@ -10,13 +10,18 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1016/j.patter.2026.101514
-  title: VERIFY: A Novel Multi-Domain Dataset Grounding LTL in Contextual Natural Language via Provable Intermediate Logic
+  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
   authors:
-  - Paapa Quansah 
-  - Pablo Rivas 
-  - Ernest Bonnah
-  publisher: International Conference on Learning Representations
-  date: '2026-04-20'
+  - Dave Bunten
+  - Jenna Tomkinson
+  - Erik Serrano
+  - Michael J. Lippincott
+  - Kenneth I. Brewer
+  - Vince Rubinetti
+  - Faisal Alquaddoomi
+  - Gregory P. Way
+  publisher: Patterns
+  date: '2026-05-01'
   link: https://doi.org/hbvg3p
   orcid: 0000-0002-4655-3773
   plugin: orcid.py
