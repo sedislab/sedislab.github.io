@@ -74,6 +74,9 @@ The long-term goal is to develop trustworthy diagnostic frameworks that enable a
 </p>
 
 <!--{% include list.html component="card" data="projects" filter="group == 'featured'" %} -->
+
+{% include section.html %}
+
 {% capture col1 %} Lorem ipsum dolor sit amet
 consectetur adipiscing elit
 sed do eiusmod tempor {% endcapture %}
@@ -87,4 +90,3 @@ consectetur adipiscing elit
 sed do eiusmod tempor {% endcapture %}
 
 {% include cols.html col1=col1 col2=col2 col3=col3 %}
-{% include section.html %}
