@@ -10,7 +10,7 @@ nav:
 You can read more about our work on <a href="https://scholar.google.com/citations?user=9zsFLyIAAAAJ&hl=en">Google Scholar</a>.
 
 
-<!--
+{% comment %}
 ## Highlighted
 
 {% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
@@ -23,4 +23,4 @@ You can read more about our work on <a href="https://scholar.google.com/citation
 {% include search-info.html %}
 
 {% include list.html data="citations" component="citation" style="rich" %}
--->
+{% endcomment %}
